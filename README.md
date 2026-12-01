@@ -38,3 +38,5 @@ Cette approximation a été corrigée dans les données géographiques fournies 
 Avis n°0014 – Territorialisation des Organisations LocoRégionales de Santé, fonction consultative du Comité de branche « Santé » de l'AVIQ, 2 avril 2024.
 
 [Consulter l'avis officiel (PDF)](https://www.aviq.be/sites/default/files/pdf/CB-Sante-avis-00014-territorialisation.pdf)
+
+Enjoy :)) 
