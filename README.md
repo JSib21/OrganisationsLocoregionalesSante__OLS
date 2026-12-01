@@ -12,10 +12,21 @@ Elles contribuent notamment à la construction de parcours de soins plus fluides
 
 ## Données disponibles
 
-Les données géographiques sont proposées dans les formats suivants :
+Un fichier CSV répertorie les communes wallonnes et leur OLS respective. Il est fourni avec un séparateur point-virgule (`;`), un séparateur décimal virgule (`,`) et un encodage Latin-1.
+
+Les limites communales utilisées correspondent à la situation de 2024, antérieure à la fusion des communes de Bastogne et de Bertogne.
+
+### Précisions sur la délimitation territoriale
+
+Dans les données initiales, les communes de Namur, Anhée et Onhaye sont entièrement attribuées à l'OLS 6 Namur-Dinant, alors qu'une partie de leur territoire relève également de l'OLS 5 Namur-Ouest.
+
+Cette approximation a été corrigée dans les données géographiques fournies aux formats GeoPackage et Shapefile, afin de tenir compte de cette répartition territoriale.
+
+## Formats disponibles
 
 - **GeoPackage (.gpkg)**
 - **Shapefile (.shp)**
+- **CSV (.csv)**
 
 ## Caractéristiques géographiques
 
